@@ -24,6 +24,17 @@ python app.py
 
 Open `http://127.0.0.1:5000` in your browser.
 
+## Docker Deployment
+
+This repo now includes a `Dockerfile` for container-based deployment platforms such as Coolify.
+
+```bash
+docker build -t flask-template .
+docker run -p 8000:8000 flask-template
+```
+
+Open `http://127.0.0.1:8000` in your browser.
+
 ## Run Tests
 
 ```bash
